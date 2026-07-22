@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "toolbox-meeting-recorder"
+version = "0.1.0"
+description = "Meeting-app detection and local audio recording"
+requires-python = ">=3.12"
+dependencies = ["sounddevice>=0.5,<1", "soundcard>=0.4,<1", "psutil>=7.2,<8"]
+
+[project.scripts]
+meeting-recorder = "meeting_recorder.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
